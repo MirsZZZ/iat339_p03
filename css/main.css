@@ -53,13 +53,7 @@ body {
     position: relative;
 }
 
-.home h1 {
-    font-family: Tempting;
-    font-weight: normal;
-    font-size: clamp(58px, 8.2vw, 145px);
-    line-height: 1.2;
-    margin: 0;
-}
+
 
 .tiger {
     height: 100%;

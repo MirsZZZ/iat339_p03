@@ -40,12 +40,14 @@
 .home-intro p {
     position: relative;
     z-index: 1;
+    top: 15px;
 
 }
 .home-img {
     width: 100%;
-    height: 100%;
-    object-fit: contain;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center;
     display: block;
 }
 .cross-button {
@@ -57,7 +59,7 @@
 }
 
 .cross-button img {
-    width: 35px;
-    height: 35px;
+    width: 30px;
+    height: 30px;
     object-fit: contain;
 }
