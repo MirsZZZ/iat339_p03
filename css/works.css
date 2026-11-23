@@ -1,0 +1,81 @@
+.works {
+    width: 100%;
+    min-height: 300px;
+}
+
+.project-content {
+    min-width: 0;
+    padding: 0 1.5vw 1.5vw;
+}
+.project-heading {
+    margin-top: 100px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2vw;
+}
+
+.project-item {
+    display: block;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-item p {
+    line-height: 1.25;
+    margin: 12px 0 0;
+    font-size: 20px;
+}
+
+.title {
+    font-family: Tempting;
+    font-size: clamp(40px, 7vw, 100px);
+    font-weight: normal;
+    line-height: 0.7;
+    margin: 0;
+    width: 50%;
+    text-align: center;
+    margin-bottom: 45px;
+ 
+
+}
+/* used w3schools to figure out how to do the gradient hover.*/
+
+.project-img {
+    display: block;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-img::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%;
+
+    background: linear-gradient(to top,rgba( 240, 228, 228, 0.8),transparent
+    );
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+.project-img:hover::after {
+    opacity: 1;
+}

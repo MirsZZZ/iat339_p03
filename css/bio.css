@@ -1,0 +1,24 @@
+.bio-title {
+    font-family: Tempting;
+    font-size: 100px;
+    font-weight: normal;
+    line-height: 0.7;
+    margin-top: 100px;
+    margin-left: 50px;
+}
+
+.bio-text {
+    max-width: 800px;
+    font-size: 25px;
+    line-height: 1;
+    margin: 0 auto;
+   
+}
+
+.cross-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+}
+
