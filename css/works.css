@@ -79,3 +79,7 @@
 .project-img:hover::after {
     opacity: 1;
 }
+
+.project-item p{
+    font-family: TIMESS;
+}

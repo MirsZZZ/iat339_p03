@@ -8,6 +8,11 @@
     src: url("../fonts/Tempting.otf");
 }
 
+@font-face {
+    font-family: "TIMESS";
+    src: url("../fonts/TIMESS.ttf");
+}
+
 * {
     box-sizing: border-box;
 }
@@ -21,6 +26,9 @@ body {
     background: rgb(240, 228, 228);
     color: black;
     font-family: Cloister Black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* used w3schools to learn abt position sticky*/
@@ -28,6 +36,7 @@ body {
 .nav {
     position: sticky;
     top: 0;
+    z-index: 100;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -61,3 +70,68 @@ body {
     justify-content: center;
     align-items: center;
 }
+
+
+.bio-text {
+    font-family: TIMESS;
+    max-width: 800px;
+    font-size: 30px;
+    line-height: 1;
+    margin: 0 auto;
+    margin-top: 250px;
+    margin-bottom: 250px;
+
+   
+}
+.contacts {
+    margin-top: 250px;
+    min-height: 360px;
+    padding: 5vw 3vw 3vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contact-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4vw;
+    font-size: 25px;
+}
+
+.contact-details a {
+    color: black;
+}
+
+.cross-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+}
+
+.cross-container {
+    position: sticky;
+    bottom: 30px;
+    
+}
+
+.footer {
+    width: 100%;
+    min-height: 70px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Cloister black;
+    font-size: 20px;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+.footer a {
+    color: rgb(240, 228, 228);
+    text-decoration: none;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+

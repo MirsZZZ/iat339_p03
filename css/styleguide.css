@@ -8,6 +8,11 @@
     src: url("../fonts/Tempting.otf");
 }
 
+@font-face {
+    font-family: "TIMESS";
+    src: url("../fonts/TIMESS.ttf");
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -24,6 +29,11 @@ body {
     font-size: 25px;
     font-family: Cloister Black;
 }
+
+p {
+    font-family: TIMESS;
+}
+
 
 .main-nav {
     display: flex;
@@ -109,6 +119,11 @@ h1, h2, h3 {
 
 .example2 p {
     margin-top: 20px;
+}
+
+.example3 p{
+    font-family: TIMESS;
+    
 }
 
 .imgs {

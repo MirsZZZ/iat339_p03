@@ -8,10 +8,12 @@
 }
 
 .bio-text {
+    font-family: TIMESS;
     max-width: 800px;
     font-size: 25px;
     line-height: 1;
     margin: 0 auto;
+
    
 }
 

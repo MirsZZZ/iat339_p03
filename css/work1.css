@@ -25,6 +25,10 @@
 
 }
 
+.home-intro p{
+    font-family: TIMESS;
+}
+
 .pinkbg {
     position: absolute;
     width: 450px;
