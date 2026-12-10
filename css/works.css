@@ -52,6 +52,19 @@
  
 
 }
+
+.title2 {
+    font-family: Tempting;
+    font-size: clamp(40px, 7vw, 100px);
+    font-weight: normal;
+    line-height: 0.7;
+    margin: 0;
+    width: 50%;
+    text-align: center;
+    margin-bottom: 45px;
+ 
+
+}
 /* used w3schools to figure out how to do the gradient hover.*/
 
 .project-img {
@@ -82,4 +95,41 @@
 
 .project-item p{
     font-family: TIMESS;
+}
+
+@media screen and (max-width: 700px){
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .title2 {
+        display: none;
+    }
+    /* w3schools to learn about nth child*/
+    
+    .project-item:nth-child(2)::before {
+        content: "Animation";
+        display: block;
+        font-family: Tempting;
+        font-size: clamp(40px, 10vw, 70px);
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .project-heading {
+        justify-content: center;
+    }
+
+    .img {
+        height: 250px;
+    }
+
+    .project-item p {
+        font-size: 20px;
+    }
+
+
+
+
+
 }

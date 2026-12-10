@@ -9,6 +9,15 @@
     transform: translate(-50%, -50%);
 
 }
+.contacts .project-title {
+    position: static;
+    transform: none;
+    margin: 0 0 1rem;
+}
+
+.contact-title {
+    margin: 0 0 2rem;
+}
 
 
 .view-projects {

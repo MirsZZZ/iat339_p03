@@ -62,7 +62,20 @@ body {
     position: relative;
 }
 
+.img {
+    max-width: 100%;
+    height: auto;
+}
 
+.name, .tiger {
+    min-width: 0;
+}
+
+.tiger img, .name img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 
 .tiger {
     height: 100%;
@@ -84,7 +97,7 @@ body {
    
 }
 .contacts {
-    margin-top: 250px;
+    margin-top: 200px;
     min-height: 360px;
     padding: 5vw 3vw 3vw;
     display: flex;
@@ -133,5 +146,37 @@ body {
     text-decoration: none;
     margin-left: 50px;
     margin-right: 50px;
+}
+
+@media screen and (max-width: 800px){
+
+    .contacts {
+        margin-top: 100px;
+        padding: 30px 20px;
+        min-height: auto;
+    }
+
+    .contact-details {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+        font-size: 20px;
+    }
+
+    .project-title {
+        font-size: 25px;
+        margin: 10px 0 35px;
+        text-align: center;
+    }
+    .bio-text {
+        font-size: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-top: 100px;
+    }
+
+    
 }
 
