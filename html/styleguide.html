@@ -10,6 +10,8 @@
     <nav class="main-nav">
         <a href="#home">Home</a>
         <a href="#colours">Colours</a>
+        <a href="#intext">In-text</a>
+        <a href="#imglink">ImageLink</a>
         <a href="#fonts">Fonts</a>
         <a href="#elements">Elements</a>
         <a href="#images">Images</a>
@@ -33,6 +35,33 @@
             <img src="../imgs/colours.png" alt="colour palette" class="colours">
 
         </section>
+        <h2>css selector</h2>
+        <p>#colours #colours h2.colours</p>
+        <code>
+            &lt;section class="direction" id="colours"&gt;&nbsp;&nbsp;&lt;h2&gt;Colour Palette&lt;/h2&gt;&nbsp;&nbsp;&lt;img src="../imgs/colours.png" alt="colour palette" class="colours"&gt;&lt;/section&gt;
+        </code>
+        <section class="in-text" id="intext">
+            <h2>In-text Link</h2>
+            <p>Visit my <a href="index.html">portfolio</a>.</p>
+        </section>
+
+        <h2>css selector</h2>
+        <p>.in-text #intext #intext h2 #intext p #intext a #intext a:hover</p>
+        <code>
+            &lt;section class="in-text" id="intext"&gt;&nbsp;&nbsp;&lt;h2&gt;In-text Link&lt;/h2&gt;&nbsp;&nbsp;&lt;p&gt;Visit my &lt;a href="index.html"&gt;portfolio&lt;/a&gt;.&lt;/p&gt;&lt;/section&gt;
+        </code>
+
+        <section class="imglink" id="imglink">
+            <h2>Image as a link</h2>
+            <a href="index.html">
+                 <img class="imagelink" src="../imgs/rottweiler.png" alt="my portfolio">
+            </a>
+        </section>
+        <h2>css selector</h2>
+        <p>.imglink #imglink #imglink h2 .imagelink:hover</p>
+        <code>
+            &lt;section class="imglink" id="imglink"&gt;&nbsp;&nbsp;&lt;h2&gt;Image as a link&lt;/h2&gt;&nbsp;&nbsp;&lt;a href="index.html"&gt;&nbsp;&nbsp;&nbsp;&nbsp;&lt;img class="imagelink" src="../imgs/rottweiler.png" alt="my portfolio"&gt;&nbsp;&nbsp;&lt;/a&gt;&lt;/section&gt;
+        </code>
 
         <!--fonts-->
         <section class="direction" id="fonts">
@@ -57,6 +86,11 @@
             </div>
             
         </section>
+        <h2>css selector</h2>
+        <p>.example1 .example1 h3.example1 p.example2 .example2 h3.example2 p.example3 .example3 h3.example3 p</p>
+        <code>
+            &lt;div class="example1"&gt;&nbsp;&nbsp;&lt;h3&gt;Tempting&lt;/h3&gt;&nbsp;&nbsp;&lt;p&gt;Tempting Font&lt;/p&gt;&nbsp;&nbsp;&lt;p&gt;used for titles and headers&lt;/p&gt;&lt;/div&gt;
+        </code>
 
         <section class="direction" id="elements">
             <h2>Elements</h2>
@@ -66,6 +100,11 @@
                 <a href="#">Projects</a>
                 <a href="#">Contacts</a>
             </div>
+            <h1>css selector</h1>
+            <p>.nav .nav a</p>
+            <code> 
+                &lt;div class="nav"&gt;&nbsp;&nbsp;&lt;a href="#"&gt;Home&lt;/a&gt;&nbsp;&nbsp;&lt;a href="#"&gt;Projects&lt;/a&gt;&nbsp;&nbsp;&lt;a href="#"&gt;Contacts&lt;/a&gt;&lt;/div&gt;
+            </code>
 
             <h3>Contacts</h3>
             <div class="contactInsta">
@@ -78,13 +117,30 @@
                 <h4>Email:</h4>
                 <p>mirandasuksawat@gmail.com</p>
             </div>
+            <h1>css selector</h1>
+            <p>.contactInsta .contactInsta h4 .contactInsta p.contactEmail .contactEmail h4 .contactEmail p</p>
+
+             <code> 
+                &lt;div class="contactInsta"&gt;&nbsp;&nbsp;&lt;h4&gt;Instagram:&lt;/h4&gt;&nbsp;&nbsp;&lt;p&gt;@mirandasuksawat&lt;/p&gt;&lt;/div&gt;
+             </code>
 
             <h3>Buttons</h3>
             <img src="../imgs/cross.png" alt="cross">
 
+            <h1>css selector</h1>
+            <p>#elements img</p>
+            <code>
+                &lt;img src="../imgs/cross.png" alt="cross"&gt;
+            </code>
+
             <h3>Hover State</h3>
             <img src="../imgs/hoverstate.png" alt="hoverstate">
 
+            <h1>css selector</h1>
+            <p>#elements img</p>
+            <code>
+                &lt;img src="../imgs/hoverstate.png" alt="hoverstate"&gt;
+            </code>
 
 
         </section>
@@ -104,6 +160,14 @@
             
 
         </section>
+
+        <h2>css selector</h2>
+        <p>#images #images h2 .imgs</p>
+        <code>
+            &lt;section class="direction" id="images"&gt;&nbsp;&nbsp;&lt;h2&gt;Images&lt;/h2&gt;&nbsp;&nbsp;&lt;img src="../imgs/Tiger.png" alt="tiger background img" class="imgs"&gt;&nbsp;&nbsp;&lt;img src="../imgs/rottweiler.png" alt="rottweiler poster" class="imgs"&gt;
+        </code>
+
+
 
     </main>
 </body>

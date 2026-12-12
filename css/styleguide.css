@@ -137,3 +137,21 @@ h1, h2, h3 {
     text-decoration: none;
     padding: 50px;
 }
+
+
+.imagelink {
+    height: 500px;
+    width: 500px;
+}
+
+.imagelink:hover {
+    opacity: 0.5;
+}
+
+.in-text a {
+    color: rgb(80,41,83);
+}
+
+.in-text a:hover {
+    color: rgb(201,166,203);
+}
